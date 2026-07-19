@@ -8,13 +8,15 @@
 ## 💻 Skills (learning)
 - HTML / CSS
 - JavaScript
-- Python (勉強中)
-- C言語 (勉強中)
+- Python(勉強中)
+- C言語 基礎
+- TypeScript
 - MySQL(勉強中)
 
 ## 🚀 Projects
 - Webコーディングをしたことがある
 - web_game_tetrisを作った
+- TypeScriptで管理ツールの開発を行っている
 
 ## 🎯 Goals
 - 自分でアプリを開発できるようになる
