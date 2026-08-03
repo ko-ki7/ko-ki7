@@ -8,10 +8,11 @@
 ## 💻 Skills (learning)
 - HTML / CSS
 - JavaScript
-- Python(勉強中)
+- Python 基礎
 - C言語 基礎
-- TypeScript
+- TypeScript (勉強中)
 - MySQL(勉強中)
+- React(勉強中)
 
 ## 🚀 Projects
 - Webコーディングをしたことがある
